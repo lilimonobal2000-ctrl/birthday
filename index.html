@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 54th Birthday Dad</title>
+
+<!-- ✅ FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#d656d1;
+  color:#fff;
+}
+
+/* HERO */
+.hero{ 
+  height:100vh;
+  background:url('images.jpeg') center/cover no-repeat; 
+  position:relative; 
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+} 
+
+.hero::after{ 
+  content:''; 
+  position:absolute; 
+  top:0;
+  left:0;
+  width:100%; 
+  height:100%; 
+  background:rgba(0,0,0,0.65); 
+} 
+
+.hero h1{ 
+  font-size:4rem; 
+  font-family:'Playfair Display',serif; 
+  z-index:1; 
+  animation:fadeIn 2s ease-in-out; 
+}
+
+button{
+  z-index:1;
+  padding:15px 30px;
+  border:none;
+  border-radius:30px;
+  background:gold;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  margin-top:30px;
+}
+
+/* SECTIONS */
+.section{
+  padding:60px 20px;
+  text-align:center;
+}
+
+/* MESSAGE */
+.timeline{
+  background:#362d2d;
+}
+
+.timeline h2{
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+.timeline p{
+  max-width:900px;
+  margin:auto;
+  line-height:1.8;
+}
+
+/* GALLERY */
+.gallery{
+  background:#b5a5a5;
+}
+
+.gallery h2{
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+.gallery div{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.gallery img{
+  width:300px;
+  height:180px;
+  object-fit:cover;
+  margin:15px;
+  border-radius:15px;
+}
+
+/* FOOTER */
+.footer{
+  background:#362d2d;
+}
+
+.footer h2{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+/* FADE */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(40px);}
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 MUSIC -->
+<audio id="bg-music" loop>
+  <source src="happy-ukulele-day.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HERO -->
+<section class="hero"> 
+  <h1>Happy 54th Birthday Dad 🎂🎉🎁</h1> 
+  <button onclick="startExperience()">Start!</button> 
+</section>
+
+<!-- MESSAGE -->
+<div class="section timeline">
+  <h2>💌 My Message to Dad 💌</h2>
+  <p>
+To my beloved Dad, Happy 54th Birthday. ˙ . ꒷ 🍰 . 𖦹˙—
+There are so many words I want to say, yet they still don’t feel enough to express how much you mean to me.  
+You’ve been the silent strength behind our family, always putting us first and never asking for anything in return.  
+Your love has been constant, steady and unconditional. 💕  
+
+There are so many things I’ve learned from you — not just through your words, but through your actions.  
+You’ve shown me what it means to be strong yet gentle, responsible yet loving.  
+I may not say it enough, but I am so proud to be your daughter. 🫶🏻
+
+As you step into your 54th year, I wish for your life to be filled with laughter, 
+your heart with calmness and your life with good health and beautiful moments.˚.🎀༘⋆
+
+Thank you for being my father, my teacher and my greatest blessing. 
+You are my forever hero 💗♥︎
+
+♡𝑰 𝒍𝒐𝒗𝒆 𝒚𝒐𝒖𝒖𝒖♡
+  </p>
+</div>
+
+<!-- GALLERY -->
+<div class="section gallery">
+  <h2>Memories</h2>
+  <div>
+    <img src="2026-03-19 20.29.08.jpg">
+    <img src="2026-03-19 20.29.16.jpg">
+    <img src="2026-03-19 20.28.56.jpg">
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="section footer">
+  <h2>We Love You Dad ❤️</h2>
+  <p>Thank you for everything you've done for us.</p>
+</div>
+
+<script>
+// 🎬 Start experience
+function startExperience(){
+  const music = document.getElementById("bg-music");
+  music.volume = 0.5;
+  music.play();
+
+  window.scrollTo({
+    top: window.innerHeight,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+</body>
+</html>
